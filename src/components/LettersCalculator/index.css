@@ -1,0 +1,65 @@
+/* Write your code here. */
+.bg-container {
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background: linear-gradient(to right, #1d976c, #93f9b9);
+  color: #ffffff;
+  font-family: 'Roboto';
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px;
+  gap: 200px;
+}
+
+.heading {
+  font-size: 40px;
+}
+
+.para {
+  margin-bottom: 0;
+}
+
+.input {
+  padding: 10px;
+  width: 100%;
+  background-color: transparent;
+  outline: none;
+  border: 1px solid white;
+  border-radius: 7px;
+  margin-bottom: 10px;
+}
+
+.count-para {
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #1d976c;
+  background-color: white;
+  width: 180px;
+}
+
+.image-card img {
+  width: 40vw;
+}
+
+@media screen and (max-width: 769px) {
+  .bg-container {
+    height: 100vh;
+  }
+
+  .container {
+    gap: 0;
+    flex-direction: column-reverse;
+  }
+  
+.image-card img {
+  width: 80vw;
+}
+}
